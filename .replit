@@ -49,7 +49,3 @@ args = "uv add requests plotly"
 [[ports]]
 localPort = 5000
 externalPort = 80
-
-[[ports]]
-localPort = 34633
-externalPort = 3000
